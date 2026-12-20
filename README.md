@@ -10,8 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** 吹雪云
-* **官网：** [吹雪云 - Register](https://xn--9kqs1lo79d.com/#/register?code=UDmEyuOL)
-* **我的邀请码：** [https://go.travisbreaker34.dpdns.org/chuixueyun](https://go.travisbreaker34.dpdns.org/chuixueyun)
+* **官网：** [官网](https://xn--9kqs1lo79d.com/#/register?code=UDmEyuOL)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/chuixueyun)
+* **备用链接：** [备用链接](https://xn--9kqs1lo79d.com/#/register?code=UDmEyuOL)
 * **行业地位：** **非常便宜的直连机场**，节点**基本全 AWS**，速度不错，日常使用很顺畅。同样是直连线路，**价格压得很低，性价比突出**。晚高峰表现不如专线，但**轻度使用、预算有限**的话很划算。
 * 🎁 最新优惠码与测速见博客评测：[{直连} 吹雪云 低价直连机场](https://travisblog.qzz.io/article/chuixueyun-review)
 
